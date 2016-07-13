@@ -34,6 +34,8 @@ where the answer in the output file would be:
 correctlikelyhood:0.6314760000000001
 learningstate:0.5020000000000002: Stu_6081594975a764c8e3a691fa2b3a321dequation_solving
 
+Note: to run the examples with the GNU tutors you can download the version I modified from: [GNU project modified](https://drive.google.com/file/d/0B_Dk9TS17zYcRnpDd3d2MHZwQUU/view?usp=sharing)  you also require the following text [terms.txt](https://drive.google.com/file/d/0B_Dk9TS17zYcYUdvVXVlMlZ2c00/view?usp=sharing) which must be placed on the root folder of the project. 
+
 For more specific information check the other wiki pages or my [Thesis](https://drive.google.com/file/d/0B_Dk9TS17zYcd2hXcWx4bFFrNFU/view)
 
 or just contact me at benjaminva@gmail.com
