@@ -34,4 +34,6 @@ where the answer in the output file would be:
 correctlikelyhood:0.6314760000000001
 learningstate:0.5020000000000002: Stu_6081594975a764c8e3a691fa2b3a321dequation_solving
 
-For more specific information check the other wiki pages or the Thesis
+For more specific information check the other wiki pages or my [Thesis](https://drive.google.com/file/d/0B_Dk9TS17zYcd2hXcWx4bFFrNFU/view)
+
+or just contact me at benjaminva@gmail.com
